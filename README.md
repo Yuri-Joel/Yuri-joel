@@ -78,8 +78,8 @@ Comecei a programar no ensino médio, no **Instituto Politécnico Industrial de 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yuri-Joel&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuri-Joel&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+ <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Yuri-Joel&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Yuri-Joel&layout=compact&theme=radical&hide_border=true&langs_count=8" />
 </div>
 
 <div align="center">

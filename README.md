@@ -14,7 +14,7 @@
 
 ## 👨🏽‍💻 Sobre mim
 
-Sou **desenvolvedor full-stack** e **Diretor de Desenvolvimento Tecnológico na [Suez Inovações](https://suez.co.ao)**, onde lidero a equipa de TI e construo soluções de tecnologia para empresas e bancos em Angola. Também desenvolvo software para clientes corporativos na **LUNARTECH**.
+Sou **desenvolvedor full-stack** e **Diretor de Desenvolvimento Tecnológico na [Suez Inovações](https://suez.co.ao)**, onde lidero a equipa de TI e construo soluções de tecnologia para empresas e bancos em Angola.
 
 Comecei a programar no ensino médio, no **Instituto Politécnico Industrial de Luanda**, e desde então nunca mais parei. Gosto de unir a parte técnica com liderança e produto: arquitetura, código limpo, entregas ágeis e melhoria contínua.
 
@@ -69,7 +69,7 @@ Comecei a programar no ensino médio, no **Instituto Politécnico Industrial de 
 |---|---|
 | 🤖 **Suzana AI** | Agente de IA corporativo com personas, voz, WhatsApp, e-mail e gestão de agendas |
 | 📞 **QiCall** | Plataforma de contact center multicanal com inbox omnichannel |
-| 👥 **SOIK360** | SaaS multi-tenant de gestão de RH |
+| 👥 **Persiste** | SaaS multi-tenant de gestão de RH Contabilidade |
 | 🏦 **Sistemas bancários** | Gestão de reclamações e monitorização de ATMs para bancos angolanos |
 | 🌍 **Sites institucionais** | Sites e plataformas web com Next.js, AWS Amplify e Cloudflare |
 

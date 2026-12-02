@@ -69,7 +69,7 @@ Comecei a programar no ensino médio, no **Instituto Politécnico Industrial de 
 |---|---|
 | 🤖 **Suzana AI** | Agente de IA corporativo com personas, voz, WhatsApp, e-mail e gestão de agendas |
 | 📞 **QiCall** | Plataforma de contact center multicanal com inbox omnichannel |
-| 👥 **Persiste** | SaaS multi-tenant de gestão de RH Contabilidade |
+| 👥 **Persiste** | SaaS multi-tenant de gestão de RH e Contabilidade |
 | 🏦 **Sistemas bancários** | Gestão de reclamações e monitorização de ATMs para bancos angolanos |
 | 🌍 **Sites institucionais** | Sites e plataformas web com Next.js, AWS Amplify e Cloudflare |
 
@@ -78,8 +78,8 @@ Comecei a programar no ensino médio, no **Instituto Politécnico Industrial de 
 ## 📊 GitHub Stats
 
 <div align="center">
- <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Yuri-Joel&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Yuri-Joel&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+  <img height="170" src="./profile-summary-card-output/radical/3-stats.svg" />
+  <img height="170" src="./profile-summary-card-output/radical/2-most-commit-language.svg" />
 </div>
 
 <div align="center">
